@@ -1,4 +1,4 @@
-# :wrench:PostgreSQL-Ansible-Control:wrench:
+# :wrench:PostgreSQL-Ansible-Automation:wrench:
 
 ## Short Description
 
